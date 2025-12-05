@@ -1,0 +1,160 @@
+<html>
+<head>
+    <title>Горные экскурсии</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .main-content {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        
+        .gallery {
+            width: 500px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+        .gallery img {
+            width: 150px;  
+            height: 200px; 
+            display: block;
+            margin: 0;
+            padding: 0;
+            border: none;
+            opacity: 0.5;
+            transition: all 0.5s ease-out; 
+            object-fit: cover; 
+        }
+        
+        .gallery img:hover {
+            opacity: 1;
+            width: 170px;   
+            height: 220px;  
+            padding: 5px;   
+            border: 6px solid navy; 
+        }
+        
+        .text-content {
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .text p {
+            transition: all 0.3s ease;
+        }
+        
+        .text p:hover {
+            font-size: 45px;
+            color: navy;
+        }
+        
+        .text .right:hover {
+            color: darkorange;
+        }
+        
+        .slogan {
+            font-size: 1.8em;
+            color: #34495e;
+            line-height: 1.4;
+            text-align: right;
+        }
+        
+        .slogan span {
+            display: block;
+        }
+        
+        .slogan .first-line {
+            margin-right: 40px;
+        }
+        
+        .slogan .second-line {
+            margin-right: 20px;
+        }
+        
+        .slogan .third-line {
+            margin-right: 60px;
+        }
+        
+        .slogan .fourth-line {
+            margin-right: 10px;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            width: 100%;
+            padding: 10px 0;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 20px;
+            gap: 20px;
+            background: linear-gradient(to bottom, lightblue, white);
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #0077cc;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2c3e50;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="#">Сезонные акции</a>
+            <a href="#">Контакты</a>
+        </nav>
+        
+        <h1>Горные экскурсии</h1>
+        
+        <div class="main-content">
+            <div class="gallery">
+                <img src="https://avatars.mds.yandex.net/i?id=2d306b86f5d58954fb77f0ec7b1bbecfb1de83a2-12325159-images-thumbs&n=13">
+                <img src="https://avatars.mds.yandex.net/i?id=0fe0bae0cc8f5f9e5ee96ef3bdba7ae774805a2e-5147134-images-thumbs&n=13">
+                <img src="https://avatars.mds.yandex.net/i?id=7ad15c4dfb66948182ad55cebaffb9e7e9ba1b33-5284430-images-thumbs&n=13">
+                <img src="https://avatars.mds.yandex.net/i?id=52bf438f0c88c22e2b15b6fdc983659b145f31ac-12388455-images-thumbs&n=13">
+                <img src="https://avatars.mds.yandex.net/i?id=acd3ea637c3d749e27b1619c097671c83952ac0124d3c9bc-12647631-images-thumbs&n=13">
+                <img src="https://avatars.mds.yandex.net/i?id=16c74877a49a04068c36cbe7da082c4cb57b4bfb-10311215-images-thumbs&n=13">
+            </div>
+            
+            <div class="text-content">
+                <div class="slogan">
+                    <span class="first-line">Только</span>
+                    <span class="second-line">горы!</span>
+                    <span class="third-line">Только</span>
+                    <span class="fourth-line">вперед!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

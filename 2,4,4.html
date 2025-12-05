@@ -1,0 +1,106 @@
+<html>
+<head>
+    <title>Зоопарк редких животных</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            width: 870px;
+            margin: 0 auto;
+        }
+        
+        .main-info {
+            float: left;
+            width: 400px;
+        }
+        
+        .main-image {
+            width: 100%;
+            height: auto;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+        
+        .advertisement {
+            float: right;
+            width: 350px;
+            margin-top: 90px;
+            padding: 30px;
+            border: 2px dotted navy;
+        }
+        
+        .ad-images {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+        }
+        
+        .ad-image {
+            width: 48%;
+            height: auto;
+            border-radius: 5px;
+        }
+        
+        .reviews {
+            width: 870px;
+            float: left;
+            margin-left: 30px;
+            clear: both;
+        }
+        
+        .review {
+            border-left: 10px double navy;
+            width: 350px;
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .reviewer-name {
+            color: firebrick;
+            border-bottom: 1px dotted firebrick;
+            display: inline-block;
+            padding-bottom: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="main-info">
+            <h1>Зоопарк редких животных</h1>
+            <h2>Более 150 видов</h2>
+            <p>Вы увидите крупных диких представителей живой природы, а также редких птиц, змей и многое другое!</p>
+            <img class="main-image" src="https://avatars.mds.yandex.net/i?id=1da273ce402bbf85e56e02912221705d3645fde7-5886906-images-thumbs&n=13">
+        </section>
+        
+        <div class="advertisement">
+            <h3>Внимание! Специальное предложение от партнёра!</h3>
+            <p>Щенки хаски от заводчика со всеми документами</p>
+            <div class="ad-images">
+                <img class="ad-image" src="https://avatars.mds.yandex.net/i?id=2e4d04ea2c0f3ce91a801615c19af6cbfe20184c-5870057-images-thumbs&n=13">
+                <img class="ad-image" src="https://avatars.mds.yandex.net/i?id=21b5348e26e455d1aeba4d7204967b0f5a32ff16-4519141-images-thumbs&n=13">
+            </div>
+        </div>
+        
+        <div class="reviews">
+            <div class="review">
+                <p class="reviewer-name">Олег</p>
+                <p>Были в серпентарии. Ребёнок в восторге!</p>
+            </div>
+            
+            <div class="review">
+                <p class="reviewer-name">Наталья</p>
+                <p>Спасибо за экскурсию! Очень интересно!</p>
+            </div>
+            
+            <div class="review">
+                <p class="reviewer-name">Анна</p>
+                <p>Так и не попали к птицам. жаль… Однако, остальное очень здорово!</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

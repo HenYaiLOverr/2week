@@ -1,0 +1,123 @@
+<html>
+<head>
+  <title>Болдеринг</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    .banner {
+      width: 100%;
+      height: 150px;
+      overflow: hidden;
+    }
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    /* Навигация */
+    nav {
+      background: #fff;
+      padding: 10px 20px;
+      text-align: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-size: 18px;
+      margin: 0 15px;
+      border-bottom: 2px solid #000; 
+      padding-bottom: 2px;
+    }
+    /* Секция "Болдеринг" */
+    .hero {
+      background: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin: 20px auto;
+      max-width: 1000px;
+      flex-wrap: wrap;
+    }
+    .gallery img {
+      width: calc(33.333% - 10px);
+      height: auto;
+      border-radius: 8px;
+    }
+    .description-box {
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 800px;
+      text-align: center;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .description-box a {
+      color: #007BFF;
+      text-decoration: underline;
+    }
+    footer {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 16px;
+      border: 2px solid #000;
+      margin: 20px auto;
+      max-width: 800px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="banner">
+    <img src="https://avatars.mds.yandex.net/i?id=f3a75fa1b08043331652def84957f2bef026d1cc-4901367-images-thumbs&n=13">
+  </header>
+
+  <nav>
+    <a href="#">Расписание</a>
+    <a href="#">О занятиях</a>
+    <a href="#">Адреса клубов</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Болдеринг</h1>
+  </section>
+
+  <div class="gallery">
+    <img src="https://avatars.mds.yandex.net/i?id=d372df38ba8ef6c3c5d845cf428af795cb39bf13-11541841-images-thumbs&n=13">
+    <img src="https://avatars.mds.yandex.net/i?id=47a666c5cd31125d9323189553ea0dfa26aab0c3-4554870-images-thumbs&n=13">
+    <img src="https://avatars.mds.yandex.net/i?id=004f02cfb31b3b5c1fc9f796fc9d5b278d4aa081-4569040-images-thumbs&n=13">
+  </div>
+
+  <div class="description-box">
+    <p>
+      Никогда не были на скалодроме? — Скорее сделайте первую попытку забраться наверх! На наших площадках залы разной сложности. Тренировки безопасны, для новичков предусмотрена атмосфера страховки, в залах работают инструкторы. Для детей выделены зоны с увлекательными аттракционами. Есть оборудование, скидки и система индивидуальных занятий. Перед посещением, пожалуйста, ознакомьтесь с <a href="#">правилами техники безопасности</a>.
+    </p>
+  </div>
+
+  <footer>
+    <p>Адрес:</p>
+    <p>Телефон:</p>
+  </footer>
+
+</body>
+</html>

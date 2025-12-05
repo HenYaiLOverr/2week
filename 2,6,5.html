@@ -1,0 +1,253 @@
+<html>
+<head>
+    <title>Sunny Travel</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background: linear-gradient(to right, #FFD700 0%, white 50%, #FFD700 100%);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 60px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+            margin: 0;
+            position: relative;
+            z-index: 1;
+            color: #2c3e50;
+            font-size: 42px;
+        }
+
+        header::before {
+            content: "ST";
+            position: absolute;
+            font-size: 140px;
+            opacity: 0.15;
+            font-weight: bold;
+            color: #2c3e50;
+            top: 50%;
+            left: 30%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+        }
+
+        h2 {
+            color: #e74c3c;
+            font-size: 22px;
+            margin: 40px 40px 15px 40px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .content-wrapper {
+            display: flex;
+            margin: 0 40px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .videos {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            min-width: 0;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            background: #f5f5f5;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            width: 100%;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .video-container:hover {
+            transform: translateY(-5px);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .side-text {
+            width: 250px;
+            padding: 25px;
+            border: 3px solid #3498db;
+            border-radius: 12px;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .side-text h3 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .side-text a {
+            font-size: 20px;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+            margin: 30px 0;
+            color: #3498db;
+            font-weight: 500;
+        }
+
+        .side-text a span {
+            border-bottom: 2px dotted #3498db;
+            padding-bottom: 3px;
+            transition: all 0.3s;
+        }
+
+        .side-text a:hover span {
+            border-bottom: 2px solid #3498db;
+            color: #e74c3c;
+        }
+
+        .small-videos {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 0 40px 40px;
+            justify-content: center;
+        }
+
+        .small-videos .video-container {
+            width: 320px;
+            height: 180px;
+            position: relative;
+            overflow: hidden;
+            background: #f5f5f5;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding-bottom: 0;
+        }
+
+        .single-video {
+            margin: 0 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .single-video .video-container {
+            width: 600px;
+            height: 340px;
+            position: relative;
+            overflow: hidden;
+            background: #f5f5f5;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding-bottom: 0;
+        }
+        
+        footer {
+            margin: 40px;
+            text-align: center;
+            padding: 30px 0;
+            background-color: #2c3e50;
+            border-radius: 10px;
+            color: white;
+        }
+
+        footer h1 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        footer a img {
+            transition: transform 0.3s;
+        }
+
+        footer a img:hover {
+            transform: scale(1.1);
+        }
+
+        .divider {
+            border: none;
+            height: 6px;
+            background: linear-gradient(to right, #FFD700, #e74c3c, #FFD700);
+            margin: 50px 40px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sunny Travel</h1>
+    </header>
+    <main>
+        <h2>Любите путешествовать?</h2>
+        <div class="content-wrapper">
+            <div class="videos">
+                <div class="video-container">
+                    <iframe src="https://youtu.be/ZpUKJ6-LMI8?si=px0htHF6Q7kAGoyV" allowfullscreen></iframe>
+                </div>
+                <div class="video-container">
+                    <iframe src="https://youtu.be/8ZagL-2YPDQ?si=tc9xWCR0-W0Td7U0" allowfullscreen></iframe>
+                </div>
+                <div class="video-container">
+                    <iframe src="https://youtu.be/51-E3qUnqd8?si=qsxumgkcqmPA8Tt_" allowfullscreen></iframe>
+                </div>
+                <div class="video-container">
+                    <iframe src="https://youtu.be/zgk96f7wDvk?si=BzMbtuzH10hGxCDn" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="side-text">
+                <h3>Полезные</h3>
+                <h3>ресурсы</h3>
+                <a href=""><span>Авиабилеты</span></a>
+                <a href=""><span>Проживание</span></a>
+                <a href=""><span>Советы</span></a>
+            </div>
+        </div>
+
+        <h2>Мечтаете об отдыхе?</h2>
+        <div class="small-videos">
+            <div class="video-container">
+                <iframe src="https://youtu.be/g_j68gITaPw?si=fGmuO5r2EpvQVqK8" allowfullscreen></iframe>
+            </div>
+            <div class="video-container">
+                <iframe src="https://youtu.be/G7g8kNazmkI?si=gjt0dMTJXXsVHwx3" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <h2>Лучшие направления</h2>
+        <div class="single-video">
+            <div class="video-container">
+                <iframe src="https://youtu.be/muyqZgA5Isk?si=phD9M8yv6vVcRbdT" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div class="divider"></div>
+    </main>
+    <footer>
+        <h1>Свяжитесь с нами для лучших предложений!</h1>
+        <a href=""><img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="VK" width="80"></a>
+    </footer>
+</body>
+</html>

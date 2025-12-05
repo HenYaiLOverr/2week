@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sea Aquarium</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #6a0dad; 
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-size: 2.5rem;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+    .gallery img {
+      flex: 1 1 calc(33.33% - 20px);
+      max-width: 300px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .content {
+      max-width: 800px;
+      background: #fff;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .content p {
+      margin-bottom: 10px;
+    }
+    .content ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sea Aquarium</h1>
+  </header>
+
+  <div class="gallery">
+    <img src="https://avatars.mds.yandex.net/i?id=180349523f4bf8d2cd022235908136cdc7703658-5232346-images-thumbs&n=13">
+    <img src="https://avatars.mds.yandex.net/i?id=ff474284d7767e1b772020cae84cd6717bc0f51f-2971924-images-thumbs&n=13">
+    <img src="https://avatars.mds.yandex.net/get-entity_search/5456976/726030084/SUx182_2x">
+  </div>
+
+  <div class="content">
+    <p>В магазинах нашей сети широкий выбор товаров для вашего морского аквариума:</p>
+    <ul>
+      <li>аквариумы объемом 100-1000 л</li>
+      <li>оборудование</li>
+      <li>грунт и украшения</li>
+      <li>кораллы, живые камни</li>
+      <li>морские животные</li>
+    </ul>
+  </div>
+</body>
+</html>

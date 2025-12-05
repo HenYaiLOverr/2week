@@ -1,0 +1,109 @@
+<html>
+<head>
+    <title>Товары для питомца</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .product-card {
+            display: inline-block;
+            width: 150px;
+            text-align: center;
+            padding: 10px;
+            border: 5px double orange;
+            margin: 20px;
+            background-color: bisque;
+        }
+
+        .product-card img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        
+        .product-name {
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        
+        .catalog-container {
+            width: 870px;
+            height: 250px;
+            background-color: lightblue;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+        }
+        
+        .principles {
+            border-top: 5px solid navy;
+            border-bottom: 5px solid navy;
+            margin: 30px auto;
+            padding: 30px;
+            text-align: center;
+            max-width: 800px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white; 
+        }
+        
+        .principle {
+            display: inline-block;
+            width: 150px;
+            margin: 0 30px;
+            vertical-align: top;
+        }
+
+        .principle img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Товары для питомца</h1>
+    
+    <div class="catalog-container">
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=3f18006c310ab7aa883899c5a7b0c00c3084e88b-5865789-images-thumbs&n=13" alt="Корма">
+            <div class="product-name">Корма</div>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=35b4a7cce6ca8002e9077327436e26db1df911f9-5470745-images-thumbs&n=13" alt="Игрушки">
+            <div class="product-name">Игрушки</div>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=2133f41af1557bd307854d13f12855c5fbda871b-5101081-images-thumbs&n=13" alt="Домики">
+            <div class="product-name">Домики</div>
+        </div>
+    </div>
+    
+    <div class="principles">
+        <div class="principle">
+            <img src="https://avatars.mds.yandex.net/i?id=c770dacf92644729cc911d6d84f03146ff38a188-4432861-images-thumbs&n=13" alt="Ветэкспертиза">
+            <div>товары проходят ветэкспертизу</div>
+        </div>
+        <div class="principle">
+            <img src="https://avatars.mds.yandex.net/i?id=3da3bd73e461dbd5f059193a2aa3c46c18a12309-5677822-images-thumbs&n=13" alt="Доставка">
+            <div>доставка в любые точки города</div>
+        </div>
+        <div class="principle">
+            <img src="https://avatars.mds.yandex.net/i?id=97d44a7e940b209944e73b43c68ce33603dda792-5231671-images-thumbs&n=13" alt="Консультация">
+            <div>бесплатная консультация</div>
+        </div>
+    </div>
+</body>
+</html>
